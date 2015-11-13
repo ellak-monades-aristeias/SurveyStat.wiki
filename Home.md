@@ -1,1 +1,4 @@
-Welcome to the SurveyStat wiki!
+Welcome to the SocialCVBuilder wiki!
+* [Installation](https://github.com/ellak-monades-aristeias/SocialCVBuilder/wiki/%CE%9F%CE%B4%CE%B7%CE%B3%CE%AF%CE%B5%CF%82-%CE%B5%CE%B3%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82)
+* Mobile Application Packaging
+* [Documentation](https://github.com/ellak-monades-aristeias/SocialCVBuilder/wiki/Documentation)
